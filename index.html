@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Juliane Barreto Confeitaria Artesanal — bolos artesanais feitos com amor, ingredientes de qualidade e muito carinho para adoçar seus melhores momentos. Santa Maria, Belford Roxo." />
+  <meta property="og:title" content="Juliane Barreto — Confeitaria Artesanal" />
+  <meta property="og:description" content="Feito com amor para adoçar seus melhores momentos! Bolos artesanais, Festival de Fatias todo sábado." />
+  <meta property="og:image" content="images/Foto da Ceo.jpeg" />
+  <title>Juliane Barreto — Confeitaria Artesanal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Nunito:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- PARTÍCULAS -->
+  <div class="particles" id="particles"></div>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#inicio" class="nav-logo">
+        <img src="images/logo sem fundo.png" alt="Juliane Barreto Confeitaria Artesanal" />
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#inicio" class="nav-link">Início</a>
+        <a href="#sobre" class="nav-link">Sobre</a>
+        <a href="#especialidades" class="nav-link">Especialidades</a>
+        <a href="#festival" class="nav-link">Festival</a>
+        <a href="#galeria" class="nav-link">Galeria</a>
+        <a href="#contato" class="nav-link">Contato</a>
+      </nav>
+      <a href="https://wa.me/5521991211857" target="_blank" class="btn-nav-whatsapp">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Fazer Pedido
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO CARROSSEL -->
+  <section class="hero" id="inicio">
+    <div class="hero-slider" id="heroSlider">
+      <div class="hero-slide active" style="background-image: url('images/hero/610693779_18554921776034202_5931374952140068051_n.jpeg')"></div>
+      <div class="hero-slide" style="background-image: url('images/hero/617506611_18556118170034202_2642430085961746510_n.jpeg')"></div>
+      <div class="hero-slide" style="background-image: url('images/hero/619615860_18557334877034202_5063795193197222326_n.jpeg')"></div>
+      <div class="hero-slide" style="background-image: url('images/hero/658403552_18579229774034202_47736423131572695_n.jpeg')"></div>
+      <div class="hero-slide" style="background-image: url('images/hero/670419066_18582985189034202_3443509958725578053_n.jpeg')"></div>
+      <div class="hero-slide" style="background-image: url('images/hero/729199762_18602625688034202_5480409552566189985_n.jpeg')"></div>
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-tagline reveal-up">Feito com amor para adoçar</p>
+      <h1 class="hero-title reveal-up delay-1">seus melhores <span class="script-text">momentos</span></h1>
+      <p class="hero-sub reveal-up delay-2">Confeitaria artesanal com ingredientes de qualidade e muito carinho em cada detalhe.</p>
+      <div class="hero-buttons reveal-up delay-3">
+        <a href="https://wa.me/5521991211857" target="_blank" class="btn-primary">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="20"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Fazer Pedido
+        </a>
+        <a href="#galeria" class="btn-secondary">Ver Criações</a>
+      </div>
+    </div>
+    <div class="hero-dots" id="heroDots"></div>
+    <div class="hero-scroll-hint">
+      <div class="scroll-line"></div>
+      <span>Role para descobrir</span>
+    </div>
+  </section>
+
+  <!-- QUALITY BAR -->
+  <section class="quality-bar">
+    <div class="quality-items">
+      <div class="quality-item"><span class="quality-icon">🍓</span><span>Ingredientes Premium</span></div>
+      <div class="quality-divider">✦</div>
+      <div class="quality-item"><span class="quality-icon">💝</span><span>Feito com Amor</span></div>
+      <div class="quality-divider">✦</div>
+      <div class="quality-item"><span class="quality-icon">🎂</span><span>Confeitaria Artesanal</span></div>
+      <div class="quality-divider">✦</div>
+      <div class="quality-item"><span class="quality-icon">⭐</span><span>Qualidade Garantida</span></div>
+      <div class="quality-divider">✦</div>
+      <div class="quality-item"><span class="quality-icon">🎉</span><span>Para Todos os Momentos</span></div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section class="sobre" id="sobre">
+    <div class="container">
+      <div class="sobre-grid">
+        <div class="sobre-imagem reveal-left">
+          <div class="sobre-img-wrapper">
+            <img src="images/Foto da Ceo.jpeg" alt="Juliane Barreto — Confeiteira Artesanal" />
+            <div class="sobre-badge">
+              <span class="badge-icon">🎂</span>
+              <span class="badge-text">Confeiteira<br/><strong>Apaixonada</strong></span>
+            </div>
+          </div>
+          <div class="sobre-floater floater-1">💕</div>
+          <div class="sobre-floater floater-2">🍰</div>
+          <div class="sobre-floater floater-3">✨</div>
+        </div>
+        <div class="sobre-texto reveal-right">
+          <p class="section-label">Quem sou eu</p>
+          <h2 class="section-title">Olá, eu sou a <span class="script-text">Juliane!</span></h2>
+          <p class="sobre-p">Sou confeiteira artesanal apaixonada pelo que faço. Cada bolo que sai das minhas mãos carrega um pedaço do meu coração e o melhor dos ingredientes — porque acredito que qualidade não é luxo, é respeito por quem vai saborear.</p>
+          <p class="sobre-p">Trabalho com <strong>materiais de primeira linha</strong>, sabores que conquistam e uma atenção especial a cada detalhe. Seja para um aniversário, casamento ou simplesmente para adoçar o seu dia, estou aqui para tornar cada momento inesquecível.</p>
+          <div class="sobre-stats">
+            <div class="stat-item"><span class="stat-num">3.1k+</span><span class="stat-label">Seguidores</span></div>
+            <div class="stat-divider"></div>
+            <div class="stat-item"><span class="stat-num">4.7k+</span><span class="stat-label">Publicações</span></div>
+            <div class="stat-divider"></div>
+            <div class="stat-item"><span class="stat-num">100%</span><span class="stat-label">Amor</span></div>
+          </div>
+          <a href="https://wa.me/5521991211857" target="_blank" class="btn-primary">Fale Comigo</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ESPECIALIDADES -->
+  <section class="especialidades" id="especialidades">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <p class="section-label">Nossos produtos</p>
+        <h2 class="section-title">Especialidades que <span class="script-text">encantam</span></h2>
+        <p class="section-desc">Cada criação é única, feita com carinho e os melhores ingredientes do mercado.</p>
+      </div>
+      <div class="cards-grid">
+        <div class="card reveal-up delay-1">
+          <div class="card-img">
+            <img src="images/portfolio/639776171_18567173944034202_4783088396235930282_n.jpeg" alt="Bolos de Aniversário" loading="lazy" />
+            <div class="card-overlay"><a href="https://wa.me/5521991211857?text=Olá Juliane! Quero encomendar um bolo de aniversário 🎂" target="_blank" class="card-btn">Encomendar</a></div>
+          </div>
+          <div class="card-body"><h3 class="card-title">Bolos de Aniversário</h3><p class="card-desc">Decorações únicas e personalizadas para tornar o seu dia ainda mais especial.</p></div>
+        </div>
+        <div class="card reveal-up delay-2">
+          <div class="card-img">
+            <img src="images/festival/f2-ninho.jpeg" alt="Bolos Artesanais" loading="lazy" />
+            <div class="card-overlay"><a href="https://wa.me/5521991211857?text=Olá Juliane! Quero encomendar um bolo! 🍰" target="_blank" class="card-btn">Encomendar</a></div>
+          </div>
+          <div class="card-body"><h3 class="card-title">Bolos Artesanais</h3><p class="card-desc">Sabores irresistíveis como Ninho com Nutella, Morango e muito mais.</p></div>
+        </div>
+        <div class="card reveal-up delay-3">
+          <div class="card-img">
+            <img src="images/portfolio/682717637_18586046782034202_1390522903365290348_n.jpeg" alt="Bolos Decorados" loading="lazy" />
+            <div class="card-overlay"><a href="https://wa.me/5521991211857?text=Olá Juliane! Quero encomendar um bolo decorado! 🎉" target="_blank" class="card-btn">Encomendar</a></div>
+          </div>
+          <div class="card-body"><h3 class="card-title">Bolos Decorados</h3><p class="card-desc">Arte e sabor juntos! Temas personalizados com acabamento impecável.</p></div>
+        </div>
+        <div class="card reveal-up delay-1">
+          <div class="card-img">
+            <img src="images/festival/f1-main.jpeg" alt="Festival de Fatias" loading="lazy" />
+            <div class="card-overlay"><a href="#festival" class="card-btn">Ver Festival</a></div>
+          </div>
+          <div class="card-body"><h3 class="card-title">Festival de Fatias</h3><p class="card-desc">Todo sábado! Venha provar fatias deliciosas a partir das 8h no Sacolão da Jack.</p></div>
+        </div>
+        <div class="card reveal-up delay-2">
+          <div class="card-img">
+            <img src="images/portfolio/730628653_18603867670034202_18314172113915525_n.jpeg" alt="Bolos Temáticos" loading="lazy" />
+            <div class="card-overlay"><a href="https://wa.me/5521991211857?text=Olá Juliane! Quero um bolo temático! 🎊" target="_blank" class="card-btn">Encomendar</a></div>
+          </div>
+          <div class="card-body"><h3 class="card-title">Bolos Temáticos</h3><p class="card-desc">Do futebol ao cartoon — tema que você quiser, realizado com perfeição.</p></div>
+        </div>
+        <div class="card reveal-up delay-3">
+          <div class="card-img">
+            <img src="images/portfolio/671072697_18584147341034202_6808304045564055654_n.jpeg" alt="Kit Festa" loading="lazy" />
+            <div class="card-overlay"><a href="https://wa.me/5521991211857?text=Olá Juliane! Quero encomendar um kit festa! 🥳" target="_blank" class="card-btn">Encomendar</a></div>
+          </div>
+          <div class="card-body"><h3 class="card-title">Kit Bolo + Docinhos</h3><p class="card-desc">Combo perfeito para a sua festa — bolo personalizado + docinhos combinando.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FESTIVAL DE FATIAS -->
+  <section class="festival" id="festival">
+    <div class="festival-bg"></div>
+    <div class="container">
+      <div class="festival-content">
+        <div class="festival-texto reveal-left">
+          <p class="section-label light">Evento Semanal</p>
+          <h2 class="section-title light">Festival de <span class="script-text gold">Fatias</span></h2>
+          <p class="festival-desc">Todo sábado a Juliane leva seus melhores bolos para o Sacolão da Jack, em Santa Maria — Belford Roxo. São sabores irresistíveis servidos em fatias generosas, feitos com ingredientes de qualidade e muito amor!</p>
+          <p class="festival-urgencia">⚡ <strong>Os bolos esgotam rápido!</strong> Quem chega cedo garante o seu sabor favorito — não perca!</p>
+          <p class="festival-quote">✦ "Venha saborear nossas delícias e viver momentos especiais!" ✦</p>
+          <div class="festival-infos">
+            <div class="festival-info-card">
+              <span class="fi-icon">📅</span>
+              <div><strong>Todo Sábado</strong><span>Semanalmente</span></div>
+            </div>
+            <div class="festival-info-card">
+              <span class="fi-icon">⏰</span>
+              <div><strong>A partir das 8h</strong><span>Da manhã</span></div>
+            </div>
+            <div class="festival-info-card">
+              <span class="fi-icon">📍</span>
+              <div><strong>Sacolão da Jack</strong><span>Santa Maria · Belford Roxo</span></div>
+            </div>
+          </div>
+          <div class="festival-btns">
+            <a href="https://wa.me/5521991211857?text=Olá Juliane! Quero garantir o meu no Festival de Fatias! 🍰" target="_blank" class="btn-gold">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="20"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              Garantir o meu
+            </a>
+            <a href="https://www.instagram.com/reel/DX8zhIkgdQc/" target="_blank" class="btn-reel">
+              <span class="reel-play-icon">▶</span>
+              <span>Ver o vídeo dos bolos</span>
+              <span class="reel-badge">REEL</span>
+            </a>
+          </div>
+        </div>
+        <div class="festival-imagens reveal-right">
+          <div class="festival-img-grid">
+            <img src="images/festival/f1-main.jpeg"    alt="Festival — mesa de bolos" class="fimg fimg-main" loading="lazy" />
+            <img src="images/festival/f2-ninho.jpeg"   alt="Festival — Ninho com Nutella" class="fimg fimg-2" loading="lazy" />
+            <img src="images/festival/f3-morango.jpeg" alt="Festival — Morango" class="fimg fimg-3" loading="lazy" />
+            <img src="images/festival/f4-festival.jpeg" alt="Festival — Juliane servindo" class="fimg fimg-4" loading="lazy" />
+          </div>
+          <div class="festival-badge-wrap">
+            <div class="festival-badge">
+              <span>🍰</span>
+              <strong>Todo<br/>Sábado!</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERIA / PORTFÓLIO -->
+  <section class="galeria" id="galeria">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <p class="section-label">Portfólio</p>
+        <h2 class="section-title">Cada bolo, <span class="script-text">uma obra de arte</span></h2>
+        <p class="section-desc">Uma mostra do carinho e da qualidade em cada criação. Clique para ver melhor.</p>
+      </div>
+
+      <!-- DESKTOP: masonry -->
+      <div class="gallery-masonry" id="galleryGrid">
+        <div class="gal-item reveal-up"><img src="images/portfolio/590431436_18550492948034202_6392671893238654953_n.jpeg" alt="Bolo artesanal" loading="lazy"/><div class="gal-overlay"><span>Ver</span></div></div>
+        <div class="gal-item reveal-up"><img src="images/portfolio/599236964_18550649923034202_1741999432887844899_n.jpeg" alt="Bolo artesanal" loading="lazy"/><div class="gal-overlay"><span>Ver</span></div></div>
+        <div class="gal-item reveal-up"><img src="images/portfolio/609045214_18554214520034202_4315946450532108074_n.jpeg" alt="Bolo artesanal" loading="lazy"/><div class="gal-overlay"><span>Ver</span></div></div>
+        <div class="gal-item reveal-up"><img src="images/portfolio/611177795_18554513182034202_6687951173045351167_n.jpeg" alt="Bolo artesanal" loading="lazy"/><div class="gal-overlay"><span>Ver</span></div></div>
+        <div class="gal-item reveal-up"><img src="images/portfolio/619199640_18557297242034202_6542008749969072552_n.jpeg" alt="Bolo artesanal" loading="lazy"/><div class="gal-overlay"><span>Ver</span></div></div>
+        <div class="gal-item reveal-up"><img src="images/portfolio/624762732_18559365850034202_2634230133863125704_n.jpeg" alt="Bolo artesanal" loading="lazy"/><div class="gal-overlay"><span>Ver</span></div></div>
+        <div class="gal-item reveal-up"><img src="images/portfolio/624766966_18560610193034202_5015645541930942094_n.jpeg" alt="Bolo artesanal" loading="lazy"/><div class="gal-overlay"><span>Ver</span></div></div>
+        <div class="gal-item reveal-up"><img src="images/portfolio/639776171_18567173944034202_4783088396235930282_n.jpeg" alt="Bolo artesanal" loading="lazy"/><div class="gal-overlay"><span>Ver</span></div></div>
+        <div class="gal-item reveal-up"><img src="images/portfolio/655751445_18576622663034202_4478069998769367403_n.jpeg" alt="Bolo artesanal" loading="lazy"/><div class="gal-overlay"><span>Ver</span></div></div>
+        <div class="gal-item reveal-up"><img src="images/portfolio/660337420_18580301473034202_8055204722866632938_n.jpeg" alt="Bolo artesanal" loading="lazy"/><div class="gal-overlay"><span>Ver</span></div></div>
+        <div class="gal-item reveal-up"><img src="images/portfolio/670501295_18584147392034202_6282188156743312595_n.jpeg" alt="Bolo artesanal" loading="lazy"/><div class="gal-overlay"><span>Ver</span></div></div>
+        <div class="gal-item reveal-up"><img src="images/portfolio/671072697_18584147341034202_6808304045564055654_n.jpeg" alt="Bolo artesanal" loading="lazy"/><div class="gal-overlay"><span>Ver</span></div></div>
+        <div class="gal-item reveal-up"><img src="images/portfolio/682717637_18586046782034202_1390522903365290348_n.jpeg" alt="Bolo artesanal" loading="lazy"/><div class="gal-overlay"><span>Ver</span></div></div>
+        <div class="gal-item reveal-up"><img src="images/portfolio/718221736_18598258273034202_9089320270942374760_n.jpeg" alt="Bolo artesanal" loading="lazy"/><div class="gal-overlay"><span>Ver</span></div></div>
+        <div class="gal-item reveal-up"><img src="images/portfolio/722961599_18599368315034202_8720817388433713129_n.jpeg" alt="Bolo artesanal" loading="lazy"/><div class="gal-overlay"><span>Ver</span></div></div>
+        <div class="gal-item reveal-up"><img src="images/portfolio/729830183_18603364774034202_2282946234987441918_n.jpeg" alt="Bolo artesanal" loading="lazy"/><div class="gal-overlay"><span>Ver</span></div></div>
+        <div class="gal-item reveal-up"><img src="images/portfolio/730628653_18603867670034202_18314172113915525_n.jpeg" alt="Bolo artesanal" loading="lazy"/><div class="gal-overlay"><span>Ver</span></div></div>
+        <div class="gal-item reveal-up"><img src="images/portfolio/730786519_18602874967034202_2940973150039868847_n.jpeg" alt="Bolo artesanal" loading="lazy"/><div class="gal-overlay"><span>Ver</span></div></div>
+        <div class="gal-item reveal-up"><img src="images/portfolio/731093495_18605845711034202_8844492721401471192_n.jpeg" alt="Bolo artesanal" loading="lazy"/><div class="gal-overlay"><span>Ver</span></div></div>
+        <div class="gal-item reveal-up"><img src="images/portfolio/645590080_940627898921847_4813332907002679109_n.jpeg" alt="Bolo artesanal" loading="lazy"/><div class="gal-overlay"><span>Ver</span></div></div>
+        <div class="gal-item reveal-up"><img src="images/portfolio/imgi_26_729199762_18602625688034202_5480409552566189985_n.jpg" alt="Bolo artesanal" loading="lazy"/><div class="gal-overlay"><span>Ver</span></div></div>
+      </div>
+
+      <div class="gallery-more reveal-up">
+        <a href="https://www.instagram.com/ju.confeitaria.artesanal/" target="_blank" class="btn-outline">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="20"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          Ver mais no Instagram
+        </a>
+      </div>
+    </div>
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+      <button class="lightbox-close" id="lightboxClose">✕</button>
+      <button class="lightbox-prev" id="lightboxPrev">❮</button>
+      <img src="" alt="Bolo Juliane Barreto" id="lightboxImg" />
+      <button class="lightbox-next" id="lightboxNext">❯</button>
+    </div>
+  </section>
+
+  <!-- DEPOIMENTOS -->
+  <section class="depoimentos" id="depoimentos">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <p class="section-label">Quem já provou sabe</p>
+        <h2 class="section-title">O que dizem sobre <span class="script-text">a Juliane</span></h2>
+      </div>
+      <div class="dep-slider" id="depSlider">
+        <div class="dep-track" id="depTrack">
+          <div class="dep-card">
+            <div class="dep-stars">⭐⭐⭐⭐⭐</div>
+            <p class="dep-text">"O bolo mais gostoso que já comi na vida! Ingredientes de qualidade, sabor incrível e a Ju ainda entregou com todo o cuidado. Amei demais!"</p>
+            <div class="dep-autor"><div class="dep-avatar">M</div><div><strong>Maria Fernanda</strong><span>Cliente fiel</span></div></div>
+          </div>
+          <div class="dep-card">
+            <div class="dep-stars">⭐⭐⭐⭐⭐</div>
+            <p class="dep-text">"Fui no Festival de Fatias pela primeira vez e já virei frequentadora! A fatia de Ninho com Nutella é um pecado. Todo sábado eu vou!"</p>
+            <div class="dep-autor"><div class="dep-avatar">A</div><div><strong>Ana Clara</strong><span>Festival de Fatias</span></div></div>
+          </div>
+          <div class="dep-card">
+            <div class="dep-stars">⭐⭐⭐⭐⭐</div>
+            <p class="dep-text">"Encomendei um bolo temático para o aniversário do meu filho e ficou perfeito! Exatamente o que pedi. A Juliane tem um talento incrível!"</p>
+            <div class="dep-autor"><div class="dep-avatar">P</div><div><strong>Patrícia Souza</strong><span>Bolo Temático</span></div></div>
+          </div>
+          <div class="dep-card">
+            <div class="dep-stars">⭐⭐⭐⭐⭐</div>
+            <p class="dep-text">"Qualidade que se vê e sabor que se sente. A Juliane usa os melhores ingredientes e isso faz toda a diferença. Super recomendo!"</p>
+            <div class="dep-autor"><div class="dep-avatar">R</div><div><strong>Roberta Lima</strong><span>Cliente frequente</span></div></div>
+          </div>
+          <div class="dep-card">
+            <div class="dep-stars">⭐⭐⭐⭐⭐</div>
+            <p class="dep-text">"Comprei uma fatia de Brigadeiro Belga no Festival e me apaixonei. Voltei na semana seguinte e comprei meia torta! Simplesmente incrível."</p>
+            <div class="dep-autor"><div class="dep-avatar">J</div><div><strong>Juliana Costa</strong><span>Festival de Fatias</span></div></div>
+          </div>
+          <div class="dep-card">
+            <div class="dep-stars">⭐⭐⭐⭐⭐</div>
+            <p class="dep-text">"Já encomendei mais de 5 bolos com a Juliane para eventos diferentes e sempre fico encantada! Ela é pontual, cuidadosa e super talentosa."</p>
+            <div class="dep-autor"><div class="dep-avatar">C</div><div><strong>Carla Mendes</strong><span>Cliente recorrente</span></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="dep-controls">
+        <button class="dep-btn" id="depPrev">❮</button>
+        <div class="dep-dots-wrap" id="depDots"></div>
+        <button class="dep-btn" id="depNext">❯</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section class="contato" id="contato">
+    <div class="contato-bg"></div>
+    <div class="container">
+      <div class="contato-content reveal-up">
+        <img src="images/logo sem fundo.png" alt="Juliane Barreto Confeitaria" class="contato-logo" />
+        <h2 class="section-title light">Vamos adoçar <span class="script-text gold">seu momento?</span></h2>
+        <p class="contato-desc">Entre em contato pelo WhatsApp para fazer seu pedido, tirar dúvidas ou saber mais sobre o Festival de Fatias. Respondo com muito carinho! 💕</p>
+        <div class="contato-links">
+          <a href="https://wa.me/5521991211857" target="_blank" class="contato-btn whatsapp">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            (21) 99121-1857
+          </a>
+          <a href="https://www.instagram.com/ju.confeitaria.artesanal/" target="_blank" class="contato-btn instagram">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            @ju.confeitaria.artesanal
+          </a>
+        </div>
+        <div class="contato-local"><span>📍 Santa Maria · Belford Roxo · RJ</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="images/logo sem fundo.png" alt="Juliane Barreto" class="footer-logo" />
+          <p>Feito com amor para adoçar seus melhores momentos.</p>
+        </div>
+        <div class="footer-links-col">
+          <h4>Navegação</h4>
+          <a href="#inicio">Início</a>
+          <a href="#sobre">Sobre</a>
+          <a href="#especialidades">Especialidades</a>
+          <a href="#festival">Festival de Fatias</a>
+          <a href="#galeria">Galeria</a>
+          <a href="#contato">Contato</a>
+        </div>
+        <div class="footer-links-col">
+          <h4>Contato</h4>
+          <a href="https://wa.me/5521991211857" target="_blank">WhatsApp: (21) 99121-1857</a>
+          <a href="https://www.instagram.com/ju.confeitaria.artesanal/" target="_blank">@ju.confeitaria.artesanal</a>
+          <span>Sacolão da Jack — Santa Maria</span>
+          <span>Belford Roxo · RJ</span>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Juliane Barreto Confeitaria Artesanal. Todos os direitos reservados.</p>
+        <p>Feito com 💕 e muito açúcar</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP FLUTUANTE -->
+  <a href="https://wa.me/5521991211857?text=Olá Juliane! Vi seu site e quero fazer um pedido! 🎂" target="_blank" class="whatsapp-float" id="whatsappFloat" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    <span class="wa-pulse"></span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
